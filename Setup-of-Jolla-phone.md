@@ -7,3 +7,6 @@ The setup of a Jolla phone to use SOGo is not straightforward.  Use this page to
 3. Fill-in username & password;
 4. For server address, set `https://sogo.example.com`
 5. For the calendar path, set `/SOGo/dav/<username>/Calendar/`
+
+4. For server address, set `https://sogo.example.com/SOGo/dav/<username>/`
+
